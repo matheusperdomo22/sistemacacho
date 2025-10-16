@@ -1,0 +1,86 @@
+[
+  {
+    "nome": "Base Líquida Matte",
+    "subtitulo": "Cobertura média, acabamento aveludado",
+    "preco": 59.90,
+    "categoria": "Base",
+    "imagem": "https://cdn.dooca.store/148163/products/base-belle-angel-mattej.jpg?v=1739035366"
+  },
+  {
+    "nome": "Corretivo Alta Cobertura",
+    "subtitulo": "Disfarça olheiras e imperfeições",
+    "preco": 34.90,
+    "categoria": "Corretivo",
+    "imagem": "https://www.revendadecosmeticos.com.br/media/webp/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/c/o/corretivo-liquido-stay-fix-ruby-rose-hb912-c00-01_2_jpg.webp"
+  },
+  {
+    "nome": "Pó Compacto HD",
+    "subtitulo": "Controla oleosidade sem pesar",
+    "preco": 42.00,
+    "categoria": "Pó",
+    "imagem": "https://static.makieoficial.com.br//biblioteca_media/paginas/20230203145731_6243993757.jpg"
+  },
+  {
+    "nome": "Paleta de Sombras Nude",
+    "subtitulo": "12 tons neutros com alta pigmentação",
+    "preco": 75.50,
+    "categoria": "Sombra",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_697148-MLB79792504706_102024-O.webps"
+  },
+  {
+    "nome": "Batom Líquido Matte",
+    "subtitulo": "Longa duração e cores intensas",
+    "preco": 29.90,
+    "categoria": "Batom",
+    "imagem": "https://www.vivaicosmeticos.com.br/wp-content/uploads/2023/06/vivai-3075.4.1-viva-vida-batom-matte-1.jpg"
+  },
+  {
+    "nome": "Máscara de Cílios Volume Max",
+    "subtitulo": "Volume e definição em uma só camada",
+    "preco": 39.90,
+    "categoria": "Máscara de Cílios",
+    "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rdwu-lz95tzow9xh341"
+  },
+  {
+    "nome": "Delineador Líquido Preto",
+    "subtitulo": "Traço preciso com secagem rápida",
+    "preco": 27.50,
+    "categoria": "Delineador",
+    "imagem": "https://res.cloudinary.com/beleza-na-web/image/upload/w_1500,f_auto,fl_progressive,q_auto:eco,w_800/v1/imagens/product/E50486/13820b57-e9aa-4415-aee1-0acb6b56d185-ed-glam-delineador-liquido-preto-50486-frontal-1.jpg"
+  },
+  {
+    "nome": "Blush Rosa Queimado",
+    "subtitulo": "Efeito natural e saudável",
+    "preco": 33.00,
+    "categoria": "Blush",
+    "imagem": "https://cdn.dooca.store/68127/products/wusou1ixiuuuyilsedaz9ku6zh9pmijadg2m_640x640+fill_ffffff.jpeg?v=1690907514&webp=0"
+  },
+  {
+    "nome": "Iluminador Glow",
+    "subtitulo": "Brilho intenso sem pesar",
+    "preco": 44.90,
+    "categoria": "Iluminador",
+    "imagem": "https://d358a814b78lcf.cloudfront.net/Custom/Content/Products/10/07/1007987_po-iluminador-glow-newface-8992_m1_637286858104996567.webp"
+  },
+  {
+    "nome": "Lápis de Olho Preto",
+    "subtitulo": "Fácil de aplicar, longa duração",
+    "preco": 19.90,
+    "categoria": "Lápis",
+    "imagem": "https://cdn.awsli.com.br/616/616737/produto/211590456f46b0c8156.jpg"
+  },
+  {
+    "nome": "Primer Facial",
+    "subtitulo": "Pele uniforme e poros disfarçados",
+    "preco": 49.90,
+    "categoria": "Primer",
+    "imagem": "https://cdn.dooca.store/148163/products/whatsapp-image-2025-08-08-at-161850-1.jpeg?v=1754680852&webp=0"
+  },
+  {
+    "nome": "Fixador de Maquiagem Spray",
+    "subtitulo": "Prolonga a duração da maquiagem",
+    "preco": 38.00,
+    "categoria": "Fixador",
+    "imagem": "https://ikesaki.vtexassets.com/arquivos/ids/310603-800-auto?v=638241857477530000&width=800&height=auto&aspect=true"
+  }
+]
